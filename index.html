@@ -16,8 +16,10 @@
 <nav>
 <a href="#about">About</a>
 <a href="#projects">Projects</a>
+<a href="#internship">Internship</a>
 <a href="#skills">Skills</a>
 <a href="#contact">Contact</a>
+<a href="https://drive.google.com/file/d/1W5DPaE-MgzZ3fbxGJKEzpNgMg3BdTrll/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Resume</a>
 </nav>
 </header>
 
@@ -35,17 +37,28 @@ learning chip design tools like Cadence.
 
 <h2>Projects</h2>
 
-<div class="project">
+<div class="filter-buttons">
+<button class="filter-btn active" data-filter="all">All</button>
+<button class="filter-btn" data-filter="hardware">Hardware</button>
+<button class="filter-btn" data-filter="software">Software</button>
+<button class="filter-btn" data-filter="real-life">Real-life</button>
+</div>
 
-<h3>VCO Design using Cadence</h3>
+<div class="project" data-category="hardware">
+
+<h3>5-Stage VCO Design — Cadence Virtuoso (180nm CMOS)</h3>
 <p>
-Designed a Voltage Controlled Oscillator and completed layout to GDS
-using Cadence tools. Analyzed frequency response and circuit performance.
+Designed and implemented a 5-stage current-starved ring oscillator/VCO at
+transistor level in 180nm CMOS technology using Cadence Virtuoso. Performed
+schematic design and simulation, then verified the design through post-layout
+simulation, DRC, LVS and parasitic extraction. Analyzed oscillation frequency,
+power consumption, transistor sizing and frequency-voltage tuning behavior,
+and studied the effect of supply voltage on oscillator performance.
 </p>
 
 </div>
 
-<div class="project">
+<div class="project" data-category="hardware software">
 
 <h3>IoT Smart Traffic Energy Controller</h3>
 <p>
@@ -55,12 +68,64 @@ consumption using sensors and microcontroller.
 
 </div>
 
-<div class="project">
+<div class="project" data-category="hardware">
 
 <h3>Antenna Design and Simulation</h3>
 <p>
 Designed and simulated an antenna using HFSS to analyze radiation
 pattern, gain and VSWR.
+</p>
+
+</div>
+
+<div class="project" data-category="hardware">
+
+<h3>Temperature-to-Voltage Converter PCB</h3>
+<p>
+Designed a thermistor-based temperature sensing circuit producing a
+proportional 0–5V output over a 0–73°C range. Carried out analog circuit
+design, component selection, schematic capture, and PCB layout and routing
+in KiCad. Fabricated and assembled the PCB, then performed hardware
+testing, measurement and calibration to validate the measured output
+against temperature.
+</p>
+
+</div>
+
+<div class="project" data-category="hardware">
+
+<h3>Operational Transconductance Amplifier (OTA) Design</h3>
+<p>
+Designed and simulated a single-stage Operational Transconductance
+Amplifier in Cadence Virtuoso. Analyzed gain, bandwidth, phase margin
+and stability using Cadence simulation tools.
+</p>
+
+</div>
+
+</section>
+
+<section id="internship">
+
+<h2>Internship</h2>
+
+<div class="project" data-category="hardware software real-life">
+
+<h3>IIIT DM Kurnool — Smart Security Patrol System</h3>
+<p><strong>May 2026 – July 2026 | Kurnool</strong></p>
+<p>
+Developed an ESP32-based IoT security patrol monitoring system for
+real-time checkpoint and personnel tracking. Implemented Bluetooth Low
+Energy (BLE) scanning on ESP32 to detect and identify nearby patrol
+devices/tags, and integrated the embedded scanner with a web-based
+monitoring dashboard for real-time patrol status, checkpoint verification
+and event logging. Built features for patrol logs, incident reporting,
+device management and analytics, working across hardware–software
+integration, device communication and event processing.
+</p>
+<p>
+Live demo:
+<a href="https://sentinel-patrol-dmk.vercel.app/" target="_blank" rel="noopener noreferrer">sentinel-patrol-dmk.vercel.app</a>
 </p>
 
 </div>
